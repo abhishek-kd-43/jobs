@@ -1,8 +1,8 @@
 {
   "status": "success",
-  "started_at": "2026-12-03T10:04:07+00:00",
-  "finished_at": "2026-12-03T10:06:51+00:00",
-  "duration_seconds": 164.72,
+  "started_at": "2026-12-03T16:54:00+00:00",
+  "finished_at": "2026-12-03T16:57:10+00:00",
+  "duration_seconds": 189.64,
   "counts": {
     "results": 90,
     "admit_cards": 90,
