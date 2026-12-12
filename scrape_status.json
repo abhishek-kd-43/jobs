@@ -1,12 +1,12 @@
 {
   "status": "success",
-  "started_at": "2026-12-11T18:41:20+00:00",
-  "finished_at": "2026-12-11T18:44:24+00:00",
-  "duration_seconds": 184.67,
+  "started_at": "2026-12-12T01:21:16+00:00",
+  "finished_at": "2026-12-12T01:23:57+00:00",
+  "duration_seconds": 160.76,
   "counts": {
     "results": 90,
     "admit_cards": 90,
-    "latest_jobs": 165,
+    "latest_jobs": 164,
     "answer_keys": 62,
     "private_jobs": 50,
     "remote_jobs": 80
